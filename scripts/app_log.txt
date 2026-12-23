@@ -1,0 +1,10 @@
+W1112 02:50:25.696000 35780 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights:  20%|█▉        | 42/212 [00:00<00:00, 367.96it/s]Loading weights:  37%|███▋      | 79/212 [00:00<00:00, 368.34it/s]Loading weights: 100%|██████████| 212/212 [00:00<00:00, 974.58it/s]
+[transformers] [1mWav2Vec2ForCTC LOAD REPORT[0m from: facebook/wav2vec2-base-960h
+Key                        | Status  | 
+---------------------------+---------+-
+wav2vec2.masked_spec_embed | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights:   7%|▋         | 31/424 [00:00<00:01, 250.25it/s]Loading weights:  13%|█▎        | 57/424 [00:00<00:01, 253.47it/s]Loading weights:  20%|█▉        | 83/424 [00:00<00:02, 164.70it/s]Loading weights:  24%|██▍       | 102/424 [00:00<00:01, 164.60it/s]Loading weights:  28%|██▊       | 120/424 [00:00<00:01, 167.38it/s]Loading weights:  33%|███▎      | 138/424 [00:00<00:01, 152.17it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 492.16it/s]

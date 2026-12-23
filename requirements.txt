@@ -1,0 +1,24 @@
+numpy>=2.0
+scipy
+pandas
+scikit-learn
+joblib
+librosa>=0.10
+soundfile
+hmmlearn>=0.3
+torch>=2.2
+transformers>=5.0
+jiwer
+nltk
+rapidfuzz
+matplotlib
+gradio>=6.0
+tabulate
+python-docx
+python-pptx
+reportlab
+pillow
+nbformat
+nbclient
+ipykernel
+playwright   # only for scripts/take_screenshots.py
